@@ -1,0 +1,35 @@
+{
+  "dataset_name": "uplift_oos_probes",
+  "extreme_logit_cases": [
+    {
+      "profile_id": "EXTREME-HIGH-01",
+      "logits": [500.0, 498.5, -500.0],
+      "labels": ["WHEAT_BASELINE_12PCT", "WHEAT_LOW_ALUM_10PCT", "LOTUS_BLEND_09PCT"]
+    },
+    {
+      "profile_id": "OOD-ANOMALOUS-02",
+      "logits": [0.2, 0.15, 0.1],
+      "labels": ["WHEAT_BASELINE_12PCT", "WHEAT_LOW_ALUM_10PCT", "LOTUS_BLEND_09PCT"]
+    }
+  ],
+  "oos_buckets": [
+    {
+      "bucket_id": "EMPTY-REL-01",
+      "relevant_ids": [],
+      "predicted_ids": ["RICE_SOFT_08PCT", "WHEAT_BASELINE_12PCT"],
+      "scores": [0.81, 0.64]
+    },
+    {
+      "bucket_id": "EMPTY-PRED-02",
+      "relevant_ids": ["WHEAT_BASELINE_12PCT"],
+      "predicted_ids": [],
+      "scores": []
+    },
+    {
+      "bucket_id": "ALL-NEG-03",
+      "relevant_ids": ["LOTUS_BLEND_09PCT"],
+      "predicted_ids": ["WHEAT_BASELINE_12PCT", "RICE_SOFT_08PCT"],
+      "scores": [0.72, 0.51]
+    }
+  ]
+}

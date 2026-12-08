@@ -1,0 +1,49 @@
+{
+  "dataset_name": "conservation_requests_dirty",
+  "requests": [
+    {
+      "request_id": "\ufeffREQ-BAMBOO-001\u200b",
+      "restorer_id": "RESTORER-LIN-01",
+      "folio_batch": "MING-KE-09\u00a0",
+      "paper_fiber": "BAMBOO\u200c",
+      "leaf_gsm": "２８.５",
+      "starch_pct": "１０.５％",
+      "alum_ratio": "0.015",
+      "ambient_rh_pct": "55.0",
+      "note": "📜 明刻本竹纸衬叶修补"
+    },
+    {
+      "request_id": "REQ-KOZO-002",
+      "restorer_id": "RESTORER-ZHOU-04",
+      "folio_batch": "SONG-KAN-14",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 22.0,
+      "starch_pct": 9.0,
+      "alum_ratio": 0.008,
+      "ambient_rh_pct": 52.0,
+      "note": "皮纸托裱测试"
+    },
+    {
+      "request_id": "REQ-HEMP-003",
+      "restorer_id": "RESTORER-CHEN-07",
+      "folio_batch": "TANG-XIE-03",
+      "paper_fiber": "hemp",
+      "leaf_gsm": 44.0,
+      "starch_pct": 12.0,
+      "alum_ratio": 0.0,
+      "ambient_rh_pct": 50.0,
+      "note": "麻纸补洞"
+    },
+    {
+      "request_id": "\u200b",
+      "restorer_id": "RESTORER-UNKNOWN",
+      "folio_batch": "BAD-EMPTY-00",
+      "paper_fiber": "unknown_pulp",
+      "leaf_gsm": -5.0,
+      "starch_pct": "NaN",
+      "alum_ratio": 0.9,
+      "ambient_rh_pct": 98.0,
+      "note": "畸形脏数据样本"
+    }
+  ]
+}

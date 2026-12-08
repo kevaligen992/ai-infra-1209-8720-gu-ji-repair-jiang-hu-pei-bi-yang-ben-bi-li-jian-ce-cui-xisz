@@ -1,0 +1,98 @@
+{
+  "baseline_recipe_id": "WHEAT_BASELINE_12PCT",
+  "recipes": {
+    "WHEAT_BASELINE_12PCT": {
+      "starch_source": "aged_wheat_starch",
+      "starch_pct": 12.0,
+      "alum_ratio": 0.0,
+      "fermentation_months": 24,
+      "press_load_kpa": 4.5,
+      "target_fibers": ["bamboo", "kozo", "hemp"]
+    },
+    "WHEAT_LOW_ALUM_10PCT": {
+      "starch_source": "aged_wheat_starch",
+      "starch_pct": 10.5,
+      "alum_ratio": 0.015,
+      "fermentation_months": 36,
+      "press_load_kpa": 4.2,
+      "target_fibers": ["bamboo", "kozo"]
+    },
+    "LOTUS_BLEND_09PCT": {
+      "starch_source": "wheat_lotus_80_20",
+      "starch_pct": 9.0,
+      "alum_ratio": 0.008,
+      "fermentation_months": 30,
+      "press_load_kpa": 3.8,
+      "target_fibers": ["kozo", "hemp"]
+    },
+    "RICE_SOFT_08PCT": {
+      "starch_source": "polished_rice_wheat_70_30",
+      "starch_pct": 8.0,
+      "alum_ratio": 0.005,
+      "fermentation_months": 18,
+      "press_load_kpa": 3.4,
+      "target_fibers": ["bamboo"]
+    }
+  },
+  "orthogonal_layers": [
+    {
+      "layer_id": "paste_viscosity_layer",
+      "total_slots": 1000,
+      "salt": "viscosity-ortho-v1",
+      "mutex_group": "folio_adhesion_press"
+    },
+    {
+      "layer_id": "drying_press_layer",
+      "total_slots": 1000,
+      "salt": "press-ortho-v1",
+      "mutex_group": "folio_adhesion_press"
+    },
+    {
+      "layer_id": "alum_buffering_layer",
+      "total_slots": 1000,
+      "salt": "alum-ortho-v1",
+      "mutex_group": "alum_ph_stability"
+    }
+  ],
+  "seed_experiments": [
+    {
+      "exp_id": "exp_wheat_low_alum_2026q4",
+      "layer_id": "paste_viscosity_layer",
+      "mutex_group": "folio_adhesion_press",
+      "priority": 90,
+      "slot_start": 0,
+      "slot_end": 500,
+      "status": "ACTIVE",
+      "control_recipe": "WHEAT_BASELINE_12PCT",
+      "treatment_recipe": "WHEAT_LOW_ALUM_10PCT",
+      "traffic_split": {"control": 0.5, "treatment": 0.5},
+      "version": 1
+    },
+    {
+      "exp_id": "exp_drying_press_cycle_2026q4",
+      "layer_id": "drying_press_layer",
+      "mutex_group": "folio_adhesion_press",
+      "priority": 60,
+      "slot_start": 0,
+      "slot_end": 400,
+      "status": "ACTIVE",
+      "control_recipe": "WHEAT_BASELINE_12PCT",
+      "treatment_recipe": "LOTUS_BLEND_09PCT",
+      "traffic_split": {"control": 0.5, "treatment": 0.5},
+      "version": 1
+    },
+    {
+      "exp_id": "exp_bamboo_alum_buffer_2026q4",
+      "layer_id": "alum_buffering_layer",
+      "mutex_group": "alum_ph_stability",
+      "priority": 75,
+      "slot_start": 200,
+      "slot_end": 800,
+      "status": "ACTIVE",
+      "control_recipe": "WHEAT_BASELINE_12PCT",
+      "treatment_recipe": "RICE_SOFT_08PCT",
+      "traffic_split": {"control": 0.5, "treatment": 0.5},
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "observation_window_days": 30,
+  "srm_chi2_critical": 6.6349,
+  "max_curl_mm": 2.4,
+  "max_brittleness_rework_rate": 0.045,
+  "min_sample_size": 20,
+  "helmholtz_temperature": 1.0,
+  "helmholtz_energy_threshold": -1.5,
+  "default_window": {
+    "start_utc": "2026-11-01T00:00:00Z",
+    "end_utc": "2026-12-01T00:00:00Z"
+  },
+  "fiber_bounds": {
+    "bamboo": {"min_gsm": 18.0, "max_gsm": 65.0, "max_alum": 0.035},
+    "kozo": {"min_gsm": 14.0, "max_gsm": 80.0, "max_alum": 0.025},
+    "hemp": {"min_gsm": 22.0, "max_gsm": 95.0, "max_alum": 0.03}
+  }
+}

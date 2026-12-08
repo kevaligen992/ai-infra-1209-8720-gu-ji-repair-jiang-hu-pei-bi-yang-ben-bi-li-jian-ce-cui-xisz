@@ -1,0 +1,19 @@
+services:
+  rarebook-paste-ab:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "21720:8000"
+    environment:
+      PASTE_DB_PATH: /tmp/rarebook_paste_ab.sqlite
+      PASTE_CONFIG_DIR: /app/configs
+      PASTE_HTTP_HOST: 0.0.0.0
+      PASTE_HTTP_PORT: 8000
+      PASTE_LEDGER_EXPORT_DIR: /tmp/rarebook_paste_exports
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
