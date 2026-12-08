@@ -1,0 +1,3427 @@
+{
+  "dataset_name": "calibration_rework_batch_2026q4",
+  "batch_id": "RW-BAMBOO-SOLO-20261208-01",
+  "recipe_id": "WHEAT_BASELINE_12PCT",
+  "warp_unit": "mm",
+  "warp_zero": 0.0,
+  "reference_sample_ids": [
+    "REF-PASTE-COUPON-2026Q4"
+  ],
+  "reference_samples": [
+    {
+      "sample_id": "REF-PASTE-COUPON-2026Q4",
+      "label": "2026Q4 熟小麦淀粉对照浆样（托裱校准基准）",
+      "status": "ACTIVE"
+    }
+  ],
+  "note": "返工检查校准批次：孤本明刻竹纸18叶等待托裱；皮纸批次集中脆裂。翘曲读数混报 mm/cm/um 与仪器零点。",
+  "records": [
+    {
+      "record_id": "BAMBOO-SOLO-001",
+      "paper_fiber": "竹纸",
+      "leaf_gsm": 24.0,
+      "curl_mm": 1.2,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-05T09:00:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-002",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 21.5,
+      "curl": 0.13,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-05T09:10:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-003",
+      "paper_fiber": "BAMBOO",
+      "leaf_gsm": 26.0,
+      "curl": 1500.0,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-05T09:20:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-004",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 19.0,
+      "curl_mm": 3.9,
+      "curl_zero": 2.4,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-05T09:30:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-005",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 22.5,
+      "curl_mm": 1.6,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-06T10:00:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-006",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 23.0,
+      "curl_mm": 1.8,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-06T10:10:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-007",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 20.0,
+      "curl_mm": 1.4,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-06T10:20:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-008",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 25.0,
+      "curl_mm": 1.9,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-06T10:30:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-009",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 21.0,
+      "curl_mm": 1.1,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-07T11:00:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-010",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 22.0,
+      "curl_mm": 1.7,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-07T11:10:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-011",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 24.5,
+      "curl_mm": 1.5,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-07T11:20:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-012",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 20.5,
+      "curl_mm": 1.3,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-07T11:30:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-013",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 23.5,
+      "curl_mm": 2.0,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-08T09:00:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-014",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 21.5,
+      "curl_mm": 1.6,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-08T09:10:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-015",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 22.5,
+      "curl_mm": 1.2,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-08T09:20:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-016",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 25.5,
+      "curl_mm": 1.8,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-08T09:30:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-017",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 19.5,
+      "curl_mm": 1.4,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-09T10:00:00Z"
+    },
+    {
+      "record_id": "BAMBOO-SOLO-018",
+      "paper_fiber": "bamboo",
+      "leaf_gsm": 23.0,
+      "curl_mm": 1.7,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-09T10:10:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-001",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 30.0,
+      "curl_mm": 1.8,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:00:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-002",
+      "paper_fiber": "皮纸",
+      "leaf_gsm": 28.0,
+      "curl": 0.19,
+      "curl_unit": "cm",
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:05:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-003",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 32.0,
+      "curl_mm": 2.0,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:10:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-004",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 26.0,
+      "curl_mm": 1.9,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:15:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-005",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 31.0,
+      "curl_mm": 2.1,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:20:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-006",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 29.0,
+      "curl_mm": 1.7,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:25:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-007",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 33.0,
+      "curl_mm": 2.2,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:30:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-008",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 27.0,
+      "curl": 2050.0,
+      "curl_unit": "um",
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:35:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-009",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 30.5,
+      "curl_mm": 1.8,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:40:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-010",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 28.5,
+      "curl_mm": 2.0,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:45:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-011",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 31.5,
+      "curl_mm": 1.9,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:50:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-012",
+      "paper_fiber": "kozo",
+      "leaf_gsm": 29.5,
+      "curl_mm": 2.1,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-10T09:55:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0000",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.64,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0001",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.643,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0002",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.579,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0003",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.47,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0004",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.609,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0005",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.528,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0006",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.553,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0007",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.307,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0008",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.127,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0009",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.263,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0010",
+      "paper_fiber": "kozo",
+      "curl": 0.0991,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0011",
+      "paper_fiber": "kozo",
+      "curl": 0.1672,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0012",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.961,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0013",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.273,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0014",
+      "paper_fiber": "kozo",
+      "curl": 0.1975,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0015",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.088,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0016",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.171,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0017",
+      "paper_fiber": "kozo",
+      "curl": 1744.9,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0018",
+      "paper_fiber": "kozo",
+      "curl": 1325.9,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0019",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.284,
+      "curl_zero": 0.516,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0020",
+      "paper_fiber": "kozo",
+      "curl": 0.0979,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0021",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.245,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0022",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.823,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0023",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.88,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0024",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.36,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0025",
+      "paper_fiber": "kozo",
+      "curl": 0.1191,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0026",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.279,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0027",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.404,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0028",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.71,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0029",
+      "paper_fiber": "kozo",
+      "curl": 0.1543,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0030",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.749,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0031",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.624,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0032",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.058,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0033",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.945,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0034",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.9,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0035",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.26,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0036",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.925,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0037",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.233,
+      "curl_zero": 0.462,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0038",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.896,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0039",
+      "paper_fiber": "kozo",
+      "curl": 1048.8,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0040",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.346,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0041",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.057,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0042",
+      "paper_fiber": "kozo",
+      "curl": 0.1327,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0043",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.69,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0044",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.074,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0045",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.769,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0046",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.631,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0047",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.158,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0048",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.025,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0049",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.022,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0050",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.995,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0051",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.747,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0052",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.291,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0053",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.849,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0054",
+      "paper_fiber": "kozo",
+      "curl": 1679.5,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0055",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.695,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0056",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.633,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0057",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.665,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0058",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.489,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0059",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.245,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0060",
+      "paper_fiber": "kozo",
+      "curl": 0.1533,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0061",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.567,
+      "curl_zero": 0.949,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0062",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.783,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0063",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.378,
+      "curl_zero": 0.583,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0064",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.505,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0065",
+      "paper_fiber": "kozo",
+      "curl": 1771.2,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0066",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.993,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0067",
+      "paper_fiber": "kozo",
+      "curl": 0.1818,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0068",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.789,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0069",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.418,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0070",
+      "paper_fiber": "kozo",
+      "curl": 0.217,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0071",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.099,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0072",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.253,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0073",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.591,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0074",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.453,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0075",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.757,
+      "curl_zero": 0.598,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0076",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.55,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0077",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.344,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0078",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.101,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0079",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.866,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0080",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.707,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0081",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.502,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0082",
+      "paper_fiber": "kozo",
+      "curl": 1583.3,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0083",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.72,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0084",
+      "paper_fiber": "kozo",
+      "curl": 1882.4,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0085",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.132,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0086",
+      "paper_fiber": "kozo",
+      "curl": 1712.9,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0087",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.621,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0088",
+      "paper_fiber": "kozo",
+      "curl": 1305.4,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0089",
+      "paper_fiber": "kozo",
+      "curl": 1409.1,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0090",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.946,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0091",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.852,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0092",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.687,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0093",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.568,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0094",
+      "paper_fiber": "kozo",
+      "curl": 2020.0,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0095",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.665,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0096",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.312,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0097",
+      "paper_fiber": "kozo",
+      "curl": 2166.6,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0098",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.041,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0099",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.11,
+      "curl_zero": 0.498,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0100",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.056,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0101",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.721,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0102",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.129,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0103",
+      "paper_fiber": "kozo",
+      "curl": 0.219,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0104",
+      "paper_fiber": "kozo",
+      "curl": 1573.8,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0105",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.736,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0106",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.72,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0107",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.97,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0108",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.1,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0109",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.173,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0110",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.078,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0111",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.787,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0112",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.381,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0113",
+      "paper_fiber": "kozo",
+      "curl": 1611.2,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0114",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.843,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0115",
+      "paper_fiber": "kozo",
+      "curl": 0.1583,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0116",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.948,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0117",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.62,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0118",
+      "paper_fiber": "kozo",
+      "curl": 1001.0,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0119",
+      "paper_fiber": "kozo",
+      "curl": 1980.0,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0120",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.992,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0121",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.484,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0122",
+      "paper_fiber": "kozo",
+      "curl": 0.1779,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0123",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.521,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0124",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.758,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0125",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.691,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0126",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.983,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0127",
+      "paper_fiber": "kozo",
+      "curl": 1458.1,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0128",
+      "paper_fiber": "kozo",
+      "curl": 1216.3,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0129",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.415,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0130",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.46,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0131",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.499,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0132",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.115,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0133",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.782,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0134",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.908,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0135",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.812,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0136",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.006,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0137",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.756,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0138",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.54,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0139",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.298,
+      "curl_zero": 0.644,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0140",
+      "paper_fiber": "kozo",
+      "curl": 0.1406,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0141",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.803,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0142",
+      "paper_fiber": "kozo",
+      "curl": 0.1769,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0143",
+      "paper_fiber": "kozo",
+      "curl": 1658.5,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0144",
+      "paper_fiber": "kozo",
+      "curl": 0.0997,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0145",
+      "paper_fiber": "kozo",
+      "curl": 2115.9,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0146",
+      "paper_fiber": "kozo",
+      "curl": 1516.4,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0147",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.709,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0148",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.906,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0149",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.319,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0150",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.022,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0151",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.514,
+      "curl_zero": 0.437,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0152",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.192,
+      "curl_zero": 0.555,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0153",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.196,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0154",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.502,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0155",
+      "paper_fiber": "kozo",
+      "curl": 1489.1,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0156",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.617,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0157",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.075,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0158",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.498,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0159",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.174,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0160",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.22,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0161",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.95,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0162",
+      "paper_fiber": "kozo",
+      "curl": 1340.6,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0163",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.752,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0164",
+      "paper_fiber": "kozo",
+      "curl": 0.1764,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0165",
+      "paper_fiber": "kozo",
+      "curl": 2087.5,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0166",
+      "paper_fiber": "kozo",
+      "curl": 0.1645,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0167",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.968,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0168",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.44,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0169",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.991,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0170",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.423,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0171",
+      "paper_fiber": "kozo",
+      "curl": 1452.9,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0172",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.981,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0173",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.648,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0174",
+      "paper_fiber": "kozo",
+      "curl": 1402.6,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0175",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.987,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0176",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.898,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0177",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.777,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0178",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.632,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0179",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.958,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0180",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.256,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0181",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.086,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0182",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.022,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0183",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.31,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0184",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.388,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0185",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.543,
+      "curl_zero": 0.731,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0186",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.556,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0187",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.531,
+      "curl_zero": 0.438,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0188",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.412,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0189",
+      "paper_fiber": "kozo",
+      "curl": 0.1606,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0190",
+      "paper_fiber": "kozo",
+      "curl": 0.1236,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0191",
+      "paper_fiber": "kozo",
+      "curl": 1757.0,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0192",
+      "paper_fiber": "kozo",
+      "curl_mm": 0.935,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0193",
+      "paper_fiber": "kozo",
+      "curl": 0.2101,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0194",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.892,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0195",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.849,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0196",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.985,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0197",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.983,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0198",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.749,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0199",
+      "paper_fiber": "kozo",
+      "curl": 0.1813,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0200",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.949,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0201",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.392,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0202",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.683,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0203",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.436,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0204",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.143,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0205",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.768,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0206",
+      "paper_fiber": "kozo",
+      "curl": 0.0936,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0207",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.592,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0208",
+      "paper_fiber": "kozo",
+      "curl": 0.1116,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0209",
+      "paper_fiber": "kozo",
+      "curl": 1019.2,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0210",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.849,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0211",
+      "paper_fiber": "kozo",
+      "curl": 0.1916,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0212",
+      "paper_fiber": "kozo",
+      "curl": 0.1664,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0213",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.945,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0214",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.188,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0215",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.208,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0216",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.228,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0217",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.462,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0218",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.283,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0219",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.25,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0220",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.675,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0221",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.382,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0222",
+      "paper_fiber": "kozo",
+      "curl": 1318.9,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0223",
+      "paper_fiber": "kozo",
+      "curl": 0.1762,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0224",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.883,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0225",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.973,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0226",
+      "paper_fiber": "kozo",
+      "curl_mm": 1.091,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-BG-0227",
+      "paper_fiber": "kozo",
+      "curl": 0.2122,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-BG-00",
+      "paper_fiber": "kozo",
+      "curl": 0.1731,
+      "curl_unit": "cm",
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "KOZO-CRACK-BG-01",
+      "paper_fiber": "kozo",
+      "curl_mm": 2.629,
+      "curl_zero": 0.457,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0000",
+      "paper_fiber": "hemp",
+      "curl_mm": 3.135,
+      "curl_zero": 0.962,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0001",
+      "paper_fiber": "hemp",
+      "curl": 0.1254,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0002",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.109,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0003",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.205,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0004",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.545,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0005",
+      "paper_fiber": "hemp",
+      "curl": 0.1965,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0006",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.934,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0007",
+      "paper_fiber": "hemp",
+      "curl": 0.1534,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0008",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.27,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0009",
+      "paper_fiber": "hemp",
+      "curl_mm": 2.725,
+      "curl_zero": 0.552,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0010",
+      "paper_fiber": "hemp",
+      "curl": 0.1656,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0011",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.424,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0012",
+      "paper_fiber": "hemp",
+      "curl": 0.1106,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0013",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.919,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0014",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.002,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0015",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.566,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0016",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.996,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0017",
+      "paper_fiber": "hemp",
+      "curl": 0.1467,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0018",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.255,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0019",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.984,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0020",
+      "paper_fiber": "hemp",
+      "curl": 1487.6,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0021",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.045,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0022",
+      "paper_fiber": "hemp",
+      "curl": 1177.5,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0023",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.823,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0024",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.215,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0025",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.21,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0026",
+      "paper_fiber": "hemp",
+      "curl": 1268.1,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0027",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.357,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0028",
+      "paper_fiber": "hemp",
+      "curl": 0.211,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0029",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.389,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0030",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.766,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0031",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.429,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0032",
+      "paper_fiber": "hemp",
+      "curl": 1624.7,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0033",
+      "paper_fiber": "hemp",
+      "curl": 916.1,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0034",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.328,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0035",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.959,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0036",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.714,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0037",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.494,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0038",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.86,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0039",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.142,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0040",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.955,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0041",
+      "paper_fiber": "hemp",
+      "curl": 2127.3,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0042",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.543,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0043",
+      "paper_fiber": "hemp",
+      "curl": 0.2168,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0044",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.959,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0045",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.251,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0046",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.313,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0047",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.493,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0048",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.269,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0049",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.812,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0050",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.444,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0051",
+      "paper_fiber": "hemp",
+      "curl": 1036.6,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0052",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.025,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0053",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.155,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0054",
+      "paper_fiber": "hemp",
+      "curl": 0.1211,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0055",
+      "paper_fiber": "hemp",
+      "curl": 1641.5,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0056",
+      "paper_fiber": "hemp",
+      "curl": 1008.6,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0057",
+      "paper_fiber": "hemp",
+      "curl": 1914.5,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0058",
+      "paper_fiber": "hemp",
+      "curl_mm": 2.84,
+      "curl_zero": 0.891,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0059",
+      "paper_fiber": "hemp",
+      "curl": 1536.2,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0060",
+      "paper_fiber": "hemp",
+      "curl": 1126.1,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0061",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.467,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0062",
+      "paper_fiber": "hemp",
+      "curl": 0.1753,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0063",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.262,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0064",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.891,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0065",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.306,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0066",
+      "paper_fiber": "hemp",
+      "curl": 1519.0,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0067",
+      "paper_fiber": "hemp",
+      "curl": 0.0908,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0068",
+      "paper_fiber": "hemp",
+      "curl": 0.0945,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0069",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.267,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0070",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.916,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0071",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.426,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0072",
+      "paper_fiber": "hemp",
+      "curl": 0.1421,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0073",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.768,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0074",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.751,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0075",
+      "paper_fiber": "hemp",
+      "curl": 0.1152,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0076",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.325,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0077",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.651,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0078",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.767,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0079",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.198,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0080",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.571,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0081",
+      "paper_fiber": "hemp",
+      "curl": 928.7,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0082",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.403,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0083",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.063,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0084",
+      "paper_fiber": "hemp",
+      "curl_mm": 2.802,
+      "curl_zero": 0.656,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0085",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.211,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0086",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.673,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0087",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.969,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0088",
+      "paper_fiber": "hemp",
+      "curl": 1157.5,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0089",
+      "paper_fiber": "hemp",
+      "curl_mm": 2.577,
+      "curl_zero": 0.645,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0090",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.586,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0091",
+      "paper_fiber": "hemp",
+      "curl": 1544.7,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0092",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.303,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0093",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.984,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0094",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.861,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0095",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.809,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0096",
+      "paper_fiber": "hemp",
+      "curl": 1208.5,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0097",
+      "paper_fiber": "hemp",
+      "curl": 1313.4,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0098",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.169,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0099",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.023,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0100",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.757,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0101",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.06,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0102",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.863,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0103",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.069,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0104",
+      "paper_fiber": "hemp",
+      "curl": 1551.1,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0105",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.532,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0106",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.759,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0107",
+      "paper_fiber": "hemp",
+      "curl_mm": 2.091,
+      "curl_zero": 0.451,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0108",
+      "paper_fiber": "hemp",
+      "curl": 1005.8,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0109",
+      "paper_fiber": "hemp",
+      "curl_mm": 2.79,
+      "curl_zero": 1.04,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0110",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.66,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0111",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.599,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0112",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.053,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0113",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.47,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0114",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.15,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0115",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.463,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0116",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.835,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0117",
+      "paper_fiber": "hemp",
+      "curl": 0.1786,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0118",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.948,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0119",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.562,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0120",
+      "paper_fiber": "hemp",
+      "curl": 1498.4,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0121",
+      "paper_fiber": "hemp",
+      "curl": 0.1994,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0122",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.639,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0123",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.277,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0124",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.882,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0125",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.639,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0126",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.166,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0127",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.839,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0128",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.055,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0129",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.47,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0130",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.336,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0131",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.25,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0132",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.391,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0133",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.917,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0134",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.604,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0135",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.779,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0136",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.605,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0137",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.197,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0138",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.705,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0139",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.248,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0140",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.81,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0141",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.813,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0142",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.415,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0143",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.617,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0144",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.476,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0145",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.308,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0146",
+      "paper_fiber": "hemp",
+      "curl": 0.1814,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0147",
+      "paper_fiber": "hemp",
+      "curl": 0.1143,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0148",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.413,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0149",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.99,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0150",
+      "paper_fiber": "hemp",
+      "curl": 0.1404,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0151",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.858,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0152",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.723,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0153",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.102,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0154",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.963,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0155",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.063,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0156",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.975,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0157",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.738,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0158",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.828,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0159",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.169,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0160",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.989,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0161",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.975,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0162",
+      "paper_fiber": "hemp",
+      "curl": 0.1977,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0163",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.901,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0164",
+      "paper_fiber": "hemp",
+      "curl": 0.0923,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0165",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.715,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0166",
+      "paper_fiber": "hemp",
+      "curl": 0.1129,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0167",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.766,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0168",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.816,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0169",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.508,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0170",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.782,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0171",
+      "paper_fiber": "hemp",
+      "curl": 0.2074,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0172",
+      "paper_fiber": "hemp",
+      "curl": 0.1791,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0173",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.943,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0174",
+      "paper_fiber": "hemp",
+      "curl": 2144.3,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0175",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.266,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0176",
+      "paper_fiber": "hemp",
+      "curl": 1374.5,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0177",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.604,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0178",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.74,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0179",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.527,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0180",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.143,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0181",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.476,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0182",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.714,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0183",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.537,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0184",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.554,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0185",
+      "paper_fiber": "hemp",
+      "curl": 2025.9,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0186",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.963,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0187",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.838,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0188",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.134,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0189",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.852,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0190",
+      "paper_fiber": "hemp",
+      "curl": 0.2012,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0191",
+      "paper_fiber": "hemp",
+      "curl": 2014.9,
+      "curl_unit": "um",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0192",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.605,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0193",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.976,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0194",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.249,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-BG-0195",
+      "paper_fiber": "hemp",
+      "curl": 0.1378,
+      "curl_unit": "cm",
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-CRACK-00",
+      "paper_fiber": "hemp",
+      "curl_mm": 0.902,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-CRACK-01",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.85,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-CRACK-02",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.91,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-CRACK-03",
+      "paper_fiber": "hemp",
+      "curl_mm": 1.14,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-12T12:00:00Z"
+    },
+    {
+      "record_id": "HEMP-OK-001",
+      "paper_fiber": "hemp",
+      "leaf_gsm": 44.0,
+      "curl_mm": 1.5,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-11T10:00:00Z"
+    },
+    {
+      "record_id": "HEMP-OK-002",
+      "paper_fiber": "麻纸",
+      "leaf_gsm": 46.0,
+      "curl_mm": 1.7,
+      "brittle_rework": 0,
+      "observed_utc": "2026-11-11T10:05:00Z"
+    },
+    {
+      "record_id": "HEMP-OK-003",
+      "paper_fiber": "hemp",
+      "leaf_gsm": 42.0,
+      "curl_mm": 1.3,
+      "brittle_rework": 1,
+      "observed_utc": "2026-11-11T10:10:00Z"
+    }
+  ]
+}

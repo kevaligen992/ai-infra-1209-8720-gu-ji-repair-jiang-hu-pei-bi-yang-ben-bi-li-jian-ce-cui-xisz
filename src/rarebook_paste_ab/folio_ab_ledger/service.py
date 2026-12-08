@@ -176,6 +176,70 @@ class FolioAbLedgerService:
             recorded_utc=recorded_utc,
         )
 
+    def record_calibration_sheet_issued(
+        self,
+        sheet: Dict[str, Any],
+        recorded_utc: Optional[str] = None,
+    ) -> LedgerChainEntry:
+        """Chain a signed paste calibration sheet (浆糊校准单签发)."""
+        payload = {
+            "sheet_id": sheet["sheet_id"],
+            "idempotency_key": sheet["idempotency_key"],
+            "batch_id": sheet["batch_id"],
+            "input_digest": sheet["input_digest"],
+            "sheet_hash": sheet["sheet_hash"],
+            "status": sheet["status"],
+            "release_decision": sheet["release_decision"],
+            "usable_for_mounting": sheet["usable_for_mounting"],
+            "recipe_id": sheet["recipe_id"],
+            "reference_sample_ids": list(sheet.get("reference_sample_ids", [])),
+            "overall_volume": sheet["overall_volume"],
+            "overall_brittle_count": sheet["overall_brittle_count"],
+            "overall_brittle_rate": sheet["overall_brittle_rate"],
+            "overall_curl_mean_mm": sheet["overall_curl_mean_mm"],
+            "allowed_fibers": list(sheet.get("allowed_fibers", [])),
+            "blocked_fibers": list(sheet.get("blocked_fibers", [])),
+            "fiber_verdicts": sheet.get("fiber_verdicts", {}),
+            "unit_variants": sheet.get("unit_variants", {}),
+        }
+        return self._append(
+            event_type="CALIBRATION_SHEET_ISSUED",
+            request_id=sheet["sheet_id"],
+            subject_key=f"CAL:{sheet['batch_id']}",
+            config_hash=sheet.get("policy_digest", ""),
+            primary_recipe_id=sheet["recipe_id"],
+            payload=payload,
+            recorded_utc=recorded_utc or sheet.get("issued_utc"),
+        )
+
+    def record_calibration_sheet_revoked(
+        self,
+        sheet: Dict[str, Any],
+        reason: str,
+        recorded_utc: Optional[str] = None,
+    ) -> LedgerChainEntry:
+        """Chain the immediate deactivation of a calibration sheet."""
+        payload = {
+            "sheet_id": sheet["sheet_id"],
+            "batch_id": sheet["batch_id"],
+            "sheet_hash": sheet["sheet_hash"],
+            "status": sheet["status"],
+            "revoked_utc": sheet.get("revoked_utc"),
+            "revoke_reason": sheet.get("revoke_reason") or reason,
+            "reason": reason,
+            "allowed_fibers": list(sheet.get("allowed_fibers", [])),
+            "blocked_fibers": list(sheet.get("blocked_fibers", [])),
+        }
+        return self._append(
+            event_type="CALIBRATION_SHEET_REVOKED",
+            request_id=f"REVOKE-{sheet['sheet_id']}",
+            subject_key=f"CAL:{sheet['batch_id']}",
+            config_hash=sheet.get("policy_digest", ""),
+            primary_recipe_id=sheet["recipe_id"],
+            payload=payload,
+            recorded_utc=recorded_utc or sheet.get("revoked_utc"),
+        )
+
     def verify_chain(self) -> ChainVerificationResult:
         if not self._entries:
             return ChainVerificationResult(valid=True, entry_count=0, head_hash=GENESIS_CHAIN_HASH)

@@ -7,6 +7,8 @@ from pathlib import Path
 from typing import Any, List, Optional
 
 from rarebook_paste_ab.exp_engine import PasteExperimentEngine
+from rarebook_paste_ab.paste_calibration.contracts import CalibrationError
+from rarebook_paste_ab.paste_calibration.fault_replay import run_fault_replay
 from rarebook_paste_ab.paste_wal_db import OptimisticLockError, ReadOnlyStorageError
 
 
@@ -24,7 +26,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     sub = parser.add_subparsers(dest="command", required=True)
 
-    sub.add_parser("demo", help="Run full normal + guardrail trip + post-trip assignment demo")
+    sub.add_parser("demo", aliases=["run"], help="Run full normal + guardrail trip + post-trip assignment demo")
     sub.add_parser("degraded", help="Run degraded OOD, extreme logit, and OOS probe scenario")
 
     assign_p = sub.add_parser("assign", help="Route a conservation request JSON payload")
@@ -54,6 +56,53 @@ def build_parser() -> argparse.ArgumentParser:
     probe_p.add_argument("--input-json", required=True, help="JSON string or path to OOS buckets JSON")
     probe_p.add_argument("--top-k", type=int, default=5, help="Top-K cutoff")
 
+    def _add_calibration_subparsers(cal_sub: argparse._SubParsersAction) -> None:
+        issue_p = cal_sub.add_parser("issue", help="Review a rework batch and sign a paste calibration sheet")
+        issue_p.add_argument("--input-json", required=True, help="JSON string or path to calibration batch JSON")
+        issue_p.add_argument("--idempotency-key", default=None, help="Optional explicit issuance idempotency key")
+        issue_p.add_argument("--export-path", default=None, help="Optional path to atomically write the sheet JSON document")
+
+        review_p = cal_sub.add_parser("review", help="Run unit/zero-normalised per-fibre review without signing")
+        review_p.add_argument("--input-json", required=True, help="JSON string or path to calibration batch JSON")
+
+        get_p = cal_sub.add_parser("get", help="Fetch a calibration sheet by sheet id")
+        get_p.add_argument("--sheet-id", required=True)
+        get_p.add_argument("--export-path", default=None, help="Optional path to atomically write the sheet JSON document")
+
+        list_p = cal_sub.add_parser("list", help="List calibration sheets")
+        list_p.add_argument("--status", default=None, choices=["ISSUED", "REVOKED"])
+
+        wd_p = cal_sub.add_parser("withdraw-reference", help="Withdraw a reference sample and revoke dependent sheets")
+        wd_p.add_argument("--sample-id", required=True)
+        wd_p.add_argument("--reason", default="cli_reference_withdrawal")
+
+        gate_p = cal_sub.add_parser("gate", help="Check whether a paper fibre may be mounted under a sheet")
+        gate_p.add_argument("--sheet-id", required=True)
+        gate_p.add_argument("--paper-fiber", required=True)
+
+        rec_p = cal_sub.add_parser("recover", help="Resume interrupted calibration issuance journal")
+        rec_p.add_argument("--dry-run", action="store_true", help="Report pending intents without completing them")
+
+        verify_p = cal_sub.add_parser("verify", help="Verify a sheet hash and lifecycle state")
+        verify_p.add_argument("--sheet-id", required=True)
+
+    cal_p = sub.add_parser("calibration", help="Paste calibration sheet (浆糊校准单) lifecycle")
+    cal_sub = cal_p.add_subparsers(dest="cal_action", required=True)
+    _add_calibration_subparsers(cal_sub)
+
+    # Alias for the same workflow under the shorter verb.
+    cal_alias_p = sub.add_parser("calibrate", help="Alias of 'calibration'")
+    cal_alias_sub = cal_alias_p.add_subparsers(dest="cal_action", required=True)
+    _add_calibration_subparsers(cal_alias_sub)
+
+    bench_p = sub.add_parser("bench", help="Benchmark 100k-volume streaming calibration review vs baseline")
+    bench_p.add_argument("--volumes", type=int, default=100_000)
+    bench_p.add_argument("--repeats", type=int, default=3)
+    bench_p.add_argument("--in-process", action="store_true", help="Use in-process best-of-3 timing instead of isolated fork children")
+
+    fr_p = sub.add_parser("fault-replay", aliases=["fuzz"], help="Adversarial unit/zero, idempotency and recovery self-check")
+    fr_p.add_argument("--volumes", type=int, default=20_000)
+
     return parser
 
 
@@ -64,6 +113,51 @@ def _load_json_arg(raw: str) -> Any:
     return json.loads(raw)
 
 
+def _run_calibration_cli(engine: PasteExperimentEngine, args: argparse.Namespace) -> int:
+    action = args.cal_action
+    if action == "issue":
+        batch = _load_json_arg(args.input_json)
+        result = engine.issue_calibration_sheet(batch, idempotency_key=args.idempotency_key)
+        if getattr(args, "export_path", None):
+            result["export_receipt"] = engine.export_calibration_sheet(
+                result["sheet_id"], args.export_path
+            )
+        _emit_json(result)
+        return 0
+    if action == "review":
+        batch = _load_json_arg(args.input_json)
+        _emit_json(engine.review_calibration_batch(batch))
+        return 0
+    if action == "get":
+        result = engine.get_calibration_sheet(args.sheet_id)
+        if getattr(args, "export_path", None):
+            result["export_receipt"] = engine.export_calibration_sheet(
+                args.sheet_id, args.export_path
+            )
+        _emit_json(result)
+        return 0
+    if action == "list":
+        _emit_json(engine.list_calibration_sheets(status=args.status))
+        return 0
+    if action == "withdraw-reference":
+        _emit_json(engine.withdraw_reference_sample(args.sample_id, reason=args.reason))
+        return 0
+    if action == "gate":
+        _emit_json(engine.calibration_mounting_gate(args.sheet_id, args.paper_fiber))
+        return 0
+    if action == "recover":
+        if args.dry_run:
+            pending = engine.calibration.store.list_pending_intents()
+            _emit_json({"pending_count": len(pending), "pending_intents": pending})
+        else:
+            _emit_json(engine.recover_calibration_issuances())
+        return 0
+    if action == "verify":
+        _emit_json(engine.verify_calibration_sheet(args.sheet_id))
+        return 0
+    raise ValueError(f"Unknown calibration action: {action}")
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
@@ -71,13 +165,13 @@ def main(argv: Optional[List[str]] = None) -> int:
     # Demo and degraded default to an isolated temp SQLite file when --db-path is omitted
     db_path = args.db_path
     temp_dir_obj = None
-    if db_path is None and args.command in {"demo", "degraded"}:
+    if db_path is None and args.command in {"demo", "run", "degraded"}:
         temp_dir_obj = tempfile.TemporaryDirectory(prefix="paste_cli_")
         db_path = str(Path(temp_dir_obj.name) / "paste_demo.sqlite")
 
     try:
         engine = PasteExperimentEngine(db_path=db_path, config_dir=args.config_dir)
-        if args.command == "demo":
+        if args.command in {"demo", "run"}:
             _emit_json(engine.run_demo())
             return 0
         if args.command == "degraded":
@@ -91,6 +185,19 @@ def main(argv: Optional[List[str]] = None) -> int:
             payload = _load_json_arg(args.input_json)
             buckets = payload.get("oos_buckets", payload) if isinstance(payload, dict) else payload
             _emit_json(engine.probe_oos(buckets, top_k=args.top_k))
+            return 0
+        if args.command in {"calibration", "calibrate"}:
+            return _run_calibration_cli(engine, args)
+        if args.command == "bench":
+            if args.in_process:
+                from rarebook_paste_ab.paste_calibration.benchmark import benchmark_review_in_process
+
+                _emit_json(benchmark_review_in_process(volumes=args.volumes))
+            else:
+                _emit_json(engine.calibration_bench(volumes=args.volumes, repeats=args.repeats))
+            return 0
+        if args.command in {"fault-replay", "fuzz"}:
+            _emit_json(run_fault_replay(bench_volumes=args.volumes))
             return 0
         if args.command == "experiment":
             if args.exp_action == "list":
@@ -121,7 +228,14 @@ def main(argv: Optional[List[str]] = None) -> int:
                 )
                 _emit_json(asdict(receipt))
                 return 0
-    except (OptimisticLockError, ReadOnlyStorageError, KeyError, ValueError, json.JSONDecodeError) as exc:
+    except (
+        OptimisticLockError,
+        ReadOnlyStorageError,
+        CalibrationError,
+        KeyError,
+        ValueError,
+        json.JSONDecodeError,
+    ) as exc:
         _emit_json({"error": type(exc).__name__, "message": str(exc)})
         return 2
     finally:

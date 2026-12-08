@@ -9,6 +9,13 @@ from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import parse_qs, urlparse
 
 from rarebook_paste_ab.exp_engine import PasteExperimentEngine
+from rarebook_paste_ab.paste_calibration.contracts import (
+    CalibrationError,
+    CalibrationSheetNotFoundError,
+    CalibrationSheetRevokedError,
+    ReferenceSampleWithdrawnError,
+    UnknownReferenceSampleError,
+)
 from rarebook_paste_ab.paste_wal_db import OptimisticLockError, ReadOnlyStorageError
 
 REGISTERED_ROUTES: List[Dict[str, str]] = [
@@ -21,6 +28,16 @@ REGISTERED_ROUTES: List[Dict[str, str]] = [
     {"method": "POST", "path": "/api/paste/guardrail/check", "summary": "Evaluate 30-day curl/SRM guardrail"},
     {"method": "GET", "path": "/api/paste/ledger", "summary": "Inspect hash-chain ledger and optional export"},
     {"method": "POST", "path": "/api/paste/probe", "summary": "Evaluate OOS ranking buckets"},
+    {"method": "POST", "path": "/api/paste/calibration/review", "summary": "Unit/zero-normalised per-fibre calibration review"},
+    {"method": "POST", "path": "/api/paste/calibration/issue", "summary": "Sign idempotent paste calibration sheet for a batch"},
+    {"method": "GET", "path": "/api/paste/calibration/sheets", "summary": "List calibration sheets"},
+    {"method": "GET", "path": "/api/paste/calibration/sheet", "summary": "Fetch one calibration sheet by sheet_id"},
+    {"method": "GET", "path": "/api/paste/calibration/references", "summary": "List reference/control samples and lifecycle status"},
+    {"method": "POST", "path": "/api/paste/calibration/withdraw-reference", "summary": "Withdraw reference sample and revoke dependent sheets"},
+    {"method": "GET", "path": "/api/paste/calibration/gate", "summary": "Per-fibre mounting gate under a calibration sheet"},
+    {"method": "POST", "path": "/api/paste/calibration/recover", "summary": "Recover interrupted calibration issuance journal"},
+    {"method": "GET", "path": "/api/paste/calibration/verify", "summary": "Verify calibration sheet hash integrity"},
+    {"method": "POST", "path": "/api/paste/bench", "summary": "Benchmark 100k-volume streaming calibration review"},
 ]
 
 
@@ -57,6 +74,22 @@ def _make_handler(engine: PasteExperimentEngine):
             parsed = urlparse(self.path)
             path = parsed.path
             query = parse_qs(parsed.query)
+            try:
+                self._route_get(path, query)
+            except OptimisticLockError as exc:
+                self._send_json(HTTPStatus.CONFLICT, {"error": "OPTIMISTIC_LOCK_CONFLICT", "message": str(exc)})
+            except ReadOnlyStorageError as exc:
+                self._send_json(HTTPStatus.SERVICE_UNAVAILABLE, {"error": "READ_ONLY_FALLBACK", "message": str(exc)})
+            except (ReferenceSampleWithdrawnError, CalibrationSheetRevokedError) as exc:
+                self._send_json(HTTPStatus.CONFLICT, {"error": type(exc).__name__, "message": str(exc)})
+            except (CalibrationSheetNotFoundError, UnknownReferenceSampleError) as exc:
+                self._send_json(HTTPStatus.NOT_FOUND, {"error": type(exc).__name__, "message": str(exc)})
+            except CalibrationError as exc:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": type(exc).__name__, "message": str(exc)})
+            except (KeyError, ValueError) as exc:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": type(exc).__name__, "message": str(exc)})
+
+        def _route_get(self, path: str, query: Dict[str, List[str]]) -> None:
             if path == "/healthz":
                 status = engine.registry.status_summary()
                 self._send_json(
@@ -78,6 +111,34 @@ def _make_handler(engine: PasteExperimentEngine):
             if path == "/api/paste/ledger":
                 export_path = query.get("export_path", [None])[0]
                 self._send_json(HTTPStatus.OK, engine.ledger_snapshot(export_path=export_path))
+                return
+            if path == "/api/paste/calibration/sheets":
+                status = query.get("status", [None])[0]
+                self._send_json(HTTPStatus.OK, engine.list_calibration_sheets(status=status))
+                return
+            if path == "/api/paste/calibration/sheet":
+                sheet_id = str(query.get("sheet_id", [""])[0])
+                sheet = engine.get_calibration_sheet(sheet_id)
+                export_path = query.get("export_path", [None])[0]
+                if export_path:
+                    sheet["export_receipt"] = engine.export_calibration_sheet(sheet_id, export_path)
+                self._send_json(HTTPStatus.OK, sheet)
+                return
+            if path == "/api/paste/calibration/references":
+                self._send_json(
+                    HTTPStatus.OK, {"samples": engine.list_reference_samples()}
+                )
+                return
+            if path == "/api/paste/calibration/gate":
+                sheet_id = str(query.get("sheet_id", [""])[0])
+                paper_fiber = str(query.get("paper_fiber", [""])[0])
+                self._send_json(
+                    HTTPStatus.OK, engine.calibration_mounting_gate(sheet_id, paper_fiber)
+                )
+                return
+            if path == "/api/paste/calibration/verify":
+                sheet_id = str(query.get("sheet_id", [""])[0])
+                self._send_json(HTTPStatus.OK, engine.verify_calibration_sheet(sheet_id))
                 return
             self._send_json(HTTPStatus.NOT_FOUND, {"error": "NOT_FOUND", "path": path})
 
@@ -125,11 +186,47 @@ def _make_handler(engine: PasteExperimentEngine):
                     top_k = int(body.get("top_k", 5))
                     self._send_json(HTTPStatus.OK, engine.probe_oos(buckets, top_k=top_k))
                     return
+                if path == "/api/paste/calibration/review":
+                    self._send_json(HTTPStatus.OK, engine.review_calibration_batch(body))
+                    return
+                if path == "/api/paste/calibration/issue":
+                    idem = body.get("idempotency_key")
+                    self._send_json(
+                        HTTPStatus.OK,
+                        engine.issue_calibration_sheet(body, idempotency_key=str(idem) if idem else None),
+                    )
+                    return
+                if path == "/api/paste/calibration/withdraw-reference":
+                    self._send_json(
+                        HTTPStatus.OK,
+                        engine.withdraw_reference_sample(
+                            str(body["sample_id"]), reason=str(body.get("reason", "http_withdrawal"))
+                        ),
+                    )
+                    return
+                if path == "/api/paste/calibration/recover":
+                    self._send_json(HTTPStatus.OK, engine.recover_calibration_issuances())
+                    return
+                if path == "/api/paste/bench":
+                    self._send_json(
+                        HTTPStatus.OK,
+                        engine.calibration_bench(
+                            volumes=int(body.get("volumes", 100_000)),
+                            repeats=int(body.get("repeats", 3)),
+                        ),
+                    )
+                    return
                 self._send_json(HTTPStatus.NOT_FOUND, {"error": "NOT_FOUND", "path": path})
             except OptimisticLockError as exc:
                 self._send_json(HTTPStatus.CONFLICT, {"error": "OPTIMISTIC_LOCK_CONFLICT", "message": str(exc)})
             except ReadOnlyStorageError as exc:
                 self._send_json(HTTPStatus.SERVICE_UNAVAILABLE, {"error": "READ_ONLY_FALLBACK", "message": str(exc)})
+            except (ReferenceSampleWithdrawnError, CalibrationSheetRevokedError) as exc:
+                self._send_json(HTTPStatus.CONFLICT, {"error": type(exc).__name__, "message": str(exc)})
+            except (CalibrationSheetNotFoundError, UnknownReferenceSampleError) as exc:
+                self._send_json(HTTPStatus.NOT_FOUND, {"error": type(exc).__name__, "message": str(exc)})
+            except CalibrationError as exc:
+                self._send_json(HTTPStatus.BAD_REQUEST, {"error": type(exc).__name__, "message": str(exc)})
             except (KeyError, ValueError, json.JSONDecodeError) as exc:
                 self._send_json(HTTPStatus.BAD_REQUEST, {"error": type(exc).__name__, "message": str(exc)})
 

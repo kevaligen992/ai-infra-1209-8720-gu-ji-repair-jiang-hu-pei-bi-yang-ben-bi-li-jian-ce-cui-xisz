@@ -19,6 +19,9 @@ from rarebook_paste_ab.brittle_cap_breaker.service import BrittleCapBreakerServi
 from rarebook_paste_ab.folio_ab_ledger.service import FolioAbLedgerService
 from rarebook_paste_ab.folio_req_router.contracts import ConserveRequest
 from rarebook_paste_ab.folio_req_router.service import FolioReqRouterService
+from rarebook_paste_ab.paste_calibration.benchmark import benchmark_review
+from rarebook_paste_ab.paste_calibration.contracts import CalibrationPolicy
+from rarebook_paste_ab.paste_calibration.service import PasteCalibrationService
 from rarebook_paste_ab.paste_exp_registry.service import PasteExpRegistryService
 from rarebook_paste_ab.paste_wal_db import PasteWalDatabase
 from rarebook_paste_ab.starch_ortho_matrix.service import StarchOrthoMatrixService
@@ -77,6 +80,127 @@ class PasteExperimentEngine:
             )
         )
         self.oos_probe = ArchivalOosProbeService(uplift_service=self.uplift_eval)
+
+        calib_cfg_path = cfg_dir / "calibration_policy.json"
+        self.calibration_cfg = _load_json(calib_cfg_path) if calib_cfg_path.is_file() else {}
+        calibration_policy = CalibrationPolicy(
+            max_curl_mm=float(self.calibration_cfg.get("max_curl_mm", thresholds.max_curl_mm)),
+            max_brittleness_rework_rate=float(
+                self.calibration_cfg.get(
+                    "max_brittleness_rework_rate", thresholds.max_brittleness_rework_rate
+                )
+            ),
+            min_fiber_volume=int(self.calibration_cfg.get("min_fiber_volume", 20)),
+            min_concentrated_reworks=int(self.calibration_cfg.get("min_concentrated_reworks", 8)),
+            concentration_share_threshold=float(
+                self.calibration_cfg.get("concentration_share_threshold", 0.4)
+            ),
+            rate_ratio_vs_overall=float(self.calibration_cfg.get("rate_ratio_vs_overall", 1.8)),
+            fiber_rate_caps=dict(
+                self.calibration_cfg.get(
+                    "fiber_rate_caps",
+                    {"bamboo": thresholds.max_brittleness_rework_rate,
+                     "kozo": thresholds.max_brittleness_rework_rate,
+                     "hemp": thresholds.max_brittleness_rework_rate},
+                )
+            ),
+            fiber_curl_caps_mm=dict(
+                self.calibration_cfg.get(
+                    "fiber_curl_caps_mm",
+                    {"bamboo": thresholds.max_curl_mm, "kozo": thresholds.max_curl_mm,
+                     "hemp": thresholds.max_curl_mm},
+                )
+            ),
+            never_require_retest=bool(self.calibration_cfg.get("never_require_retest", True)),
+            default_recipe_id=str(
+                self.calibration_cfg.get("default_recipe_id", self.baseline_recipe_id)
+            ),
+            policy_version=str(self.calibration_cfg.get("policy_version", "cal-policy-v1")),
+        )
+        self.calibration = PasteCalibrationService(
+            db_path=resolved_db,
+            ledger=self.ledger,
+            policy=calibration_policy,
+        )
+        if self.calibration_cfg.get("seed_reference_samples"):
+            self.calibration.seed_reference_samples(self.calibration_cfg["seed_reference_samples"])
+
+    # ------------------------------------------------------- calibration sheets
+    def review_calibration_batch(self, batch: Dict[str, Any]) -> Dict[str, Any]:
+        """Run unit/zero-normalised per-fibre review for a rework batch."""
+        review = self.calibration.review_batch(batch)
+        return asdict(review)
+
+    def issue_calibration_sheet(
+        self,
+        batch: Dict[str, Any],
+        idempotency_key: Optional[str] = None,
+    ) -> Dict[str, Any]:
+        """Sign a paste calibration sheet; re-runs are idempotent replays."""
+        receipt = self.calibration.issue_sheet(batch, idempotency_key=idempotency_key)
+        result = asdict(receipt)
+        sheet = result["sheet"]
+        # Flatten the most operationally important fields for CLI/HTTP callers.
+        result.update(
+            {
+                "ok": True,
+                "sheet_id": sheet["sheet_id"],
+                "idempotency_key": sheet["idempotency_key"],
+                "status": sheet["status"],
+                "release_decision": sheet["release_decision"],
+                "usable_for_mounting": sheet["usable_for_mounting"],
+                "recipe_id": sheet["recipe_id"],
+                "sheet_hash": sheet["sheet_hash"],
+                "allowed_fibers": sheet["allowed_fibers"],
+                "blocked_fibers": sheet["blocked_fibers"],
+                "issued_utc": sheet["issued_utc"],
+                "replayed": receipt.replayed,
+                "deduplicated": receipt.deduplicated,
+                "recovered": receipt.recovered,
+            }
+        )
+        return result
+
+    def withdraw_reference_sample(self, sample_id: str, reason: str = "") -> Dict[str, Any]:
+        """Withdraw a control sample and immediately revoke dependent sheets."""
+        return self.calibration.withdraw_reference_sample(sample_id, reason=reason)
+
+    def register_reference_sample(
+        self, sample_id: str, label: str = "", **metadata: Any
+    ) -> Dict[str, Any]:
+        sample = self.calibration.register_reference_sample(
+            sample_id=sample_id, label=label, metadata=metadata or None
+        )
+        return asdict(sample)
+
+    def list_reference_samples(self) -> List[Dict[str, Any]]:
+        return [asdict(s) for s in self.calibration.list_reference_samples()]
+
+    def get_calibration_sheet(self, sheet_id: str) -> Dict[str, Any]:
+        return asdict(self.calibration.get_sheet(sheet_id))
+
+    def get_calibration_sheet_by_key(self, key: str) -> Dict[str, Any]:
+        return asdict(self.calibration.get_sheet_by_key(key))
+
+    def list_calibration_sheets(self, status: Optional[str] = None) -> Dict[str, Any]:
+        sheets = [asdict(s) for s in self.calibration.list_sheets(status=status)]
+        return {"count": len(sheets), "sheets": sheets}
+
+    def calibration_mounting_gate(self, sheet_id: str, paper_fiber: str) -> Dict[str, Any]:
+        return self.calibration.mounting_gate(sheet_id, paper_fiber)
+
+    def recover_calibration_issuances(self) -> Dict[str, Any]:
+        receipts = self.calibration.recover_pending_issuances()
+        return {"recovered_count": len(receipts), "receipts": [asdict(r) for r in receipts]}
+
+    def verify_calibration_sheet(self, sheet_id: str) -> Dict[str, Any]:
+        return self.calibration.verify_sheet_integrity(sheet_id)
+
+    def export_calibration_sheet(self, sheet_id: str, output_path: str) -> Dict[str, Any]:
+        return self.calibration.export_sheet_atomic(sheet_id, output_path)
+
+    def calibration_bench(self, volumes: int = 100_000, repeats: int = 3) -> Dict[str, Any]:
+        return benchmark_review(volumes=volumes, repeats=repeats)
 
     def assign_request(self, payload: Dict[str, Any]) -> Dict[str, Any]:
         req = ConserveRequest(

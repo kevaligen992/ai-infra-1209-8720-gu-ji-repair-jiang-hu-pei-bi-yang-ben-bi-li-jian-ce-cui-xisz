@@ -1,0 +1,29 @@
+{
+  "policy_version": "cal-policy-v1",
+  "max_curl_mm": 2.4,
+  "max_brittleness_rework_rate": 0.045,
+  "min_fiber_volume": 20,
+  "min_concentrated_reworks": 8,
+  "concentration_share_threshold": 0.4,
+  "rate_ratio_vs_overall": 1.8,
+  "fiber_rate_caps": {
+    "bamboo": 0.045,
+    "kozo": 0.045,
+    "hemp": 0.045
+  },
+  "fiber_curl_caps_mm": {
+    "bamboo": 2.4,
+    "kozo": 2.4,
+    "hemp": 2.4
+  },
+  "never_require_retest": true,
+  "default_recipe_id": "WHEAT_BASELINE_12PCT",
+  "warp_units": ["mm", "cm", "um", "mil", "in", "m"],
+  "seed_reference_samples": [
+    {
+      "sample_id": "REF-PASTE-COUPON-2026Q4",
+      "label": "2026Q4 熟小麦淀粉对照浆样（托裱校准基准）",
+      "status": "ACTIVE"
+    }
+  ]
+}
